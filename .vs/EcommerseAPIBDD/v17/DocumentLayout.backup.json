@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\source\\repos\\EcommerseAPIBDD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1077312-619D-4F38-939D-3A4AE75AB311}|EcommerseAPIBDD\\EcommerseAPIBDD.csproj|c:\\users\\lenovo\\source\\repos\\ecommerseapibdd\\ecommerseapibdd\\test\\productfeatureexecution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1077312-619D-4F38-939D-3A4AE75AB311}|EcommerseAPIBDD\\EcommerseAPIBDD.csproj|solutionrelative:ecommerseapibdd\\test\\productfeatureexecution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1077312-619D-4F38-939D-3A4AE75AB311}|EcommerseAPIBDD\\EcommerseAPIBDD.csproj|c:\\users\\lenovo\\source\\repos\\ecommerseapibdd\\ecommerseapibdd\\testrunner\\productfeaturerunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1077312-619D-4F38-939D-3A4AE75AB311}|EcommerseAPIBDD\\EcommerseAPIBDD.csproj|solutionrelative:ecommerseapibdd\\testrunner\\productfeaturerunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1077312-619D-4F38-939D-3A4AE75AB311}|EcommerseAPIBDD\\EcommerseAPIBDD.csproj|c:\\users\\lenovo\\source\\repos\\ecommerseapibdd\\ecommerseapibdd\\testdata\\addtocartdata.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1077312-619D-4F38-939D-3A4AE75AB311}|EcommerseAPIBDD\\EcommerseAPIBDD.csproj|solutionrelative:ecommerseapibdd\\testdata\\addtocartdata.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1077312-619D-4F38-939D-3A4AE75AB311}|EcommerseAPIBDD\\EcommerseAPIBDD.csproj|c:\\users\\lenovo\\source\\repos\\ecommerseapibdd\\ecommerseapibdd\\utilities\\testdatareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1077312-619D-4F38-939D-3A4AE75AB311}|EcommerseAPIBDD\\EcommerseAPIBDD.csproj|solutionrelative:ecommerseapibdd\\utilities\\testdatareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 547,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductFeatureRunner.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\EcommerseAPIBDD\\EcommerseAPIBDD\\TestRunner\\ProductFeatureRunner.cs",
+              "RelativeDocumentMoniker": "EcommerseAPIBDD\\TestRunner\\ProductFeatureRunner.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\EcommerseAPIBDD\\EcommerseAPIBDD\\TestRunner\\ProductFeatureRunner.cs",
+              "RelativeToolTip": "EcommerseAPIBDD\\TestRunner\\ProductFeatureRunner.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwB0AAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:40:58.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddToCartData.json",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\EcommerseAPIBDD\\EcommerseAPIBDD\\TestData\\AddToCartData.json",
+              "RelativeDocumentMoniker": "EcommerseAPIBDD\\TestData\\AddToCartData.json",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\EcommerseAPIBDD\\EcommerseAPIBDD\\TestData\\AddToCartData.json",
+              "RelativeToolTip": "EcommerseAPIBDD\\TestData\\AddToCartData.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-14T04:03:45.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductFeatureExecution.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\EcommerseAPIBDD\\EcommerseAPIBDD\\Test\\ProductFeatureExecution.cs",
+              "RelativeDocumentMoniker": "EcommerseAPIBDD\\Test\\ProductFeatureExecution.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\EcommerseAPIBDD\\EcommerseAPIBDD\\Test\\ProductFeatureExecution.cs",
+              "RelativeToolTip": "EcommerseAPIBDD\\Test\\ProductFeatureExecution.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T09:49:30.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestDataReader.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\EcommerseAPIBDD\\EcommerseAPIBDD\\Utilities\\TestDataReader.cs",
+              "RelativeDocumentMoniker": "EcommerseAPIBDD\\Utilities\\TestDataReader.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\EcommerseAPIBDD\\EcommerseAPIBDD\\Utilities\\TestDataReader.cs",
+              "RelativeToolTip": "EcommerseAPIBDD\\Utilities\\TestDataReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T13:04:57.109Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 46,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
